@@ -1,0 +1,219 @@
+{
+  "analyses": [
+    {
+      "id": "23a8b346-d923-45a9-a29e-5c31e7f0652c",
+      "kind": "email",
+      "input": "URGENT: verify your account",
+      "sender": "security@account-check.example",
+      "score": 57,
+      "verdict": "suspicious",
+      "indicators": [
+        "The message uses urgency or threatens account consequences.",
+        "The message mentions sensitive credentials or financial information.",
+        "The message encourages you to click, sign in, or provide details."
+      ],
+      "recommendation": "Do not click links, open unexpected attachments, or share information. Verify the request using a separate, known contact method.",
+      "createdAt": "2026-12-29T13:47:11.126Z"
+    },
+    {
+      "id": "b06dd690-d329-44a7-94ea-067c099c5633",
+      "kind": "url",
+      "input": "https://[2001:db8::1]",
+      "score": 30,
+      "verdict": "caution",
+      "indicators": [
+        "The link uses an IP address instead of a domain name."
+      ],
+      "recommendation": "Pause before opening it. Verify the sender and domain through a separate, trusted channel.",
+      "createdAt": "2026-12-29T13:47:01.994Z"
+    },
+    {
+      "id": "635a0e00-1d14-48c0-b6d0-a286100ff69e",
+      "kind": "email",
+      "input": "URGENT verify your account",
+      "sender": "security@account-check.example",
+      "score": 75,
+      "verdict": "suspicious",
+      "indicators": [
+        "The message uses urgency or threatens account consequences.",
+        "The message mentions sensitive credentials or financial information.",
+        "The message requests payment or an unusual transfer.",
+        "The message encourages you to click, sign in, or provide details."
+      ],
+      "recommendation": "Do not click links, open unexpected attachments, or share information. Verify the request using a separate, known contact method.",
+      "createdAt": "2026-12-29T13:47:01.970Z"
+    },
+    {
+      "id": "843e515f-c848-4407-8aec-bb970b6365f3",
+      "kind": "url",
+      "input": "https://example.com",
+      "score": 0,
+      "verdict": "lower-risk",
+      "indicators": [
+        "No common warning signs were detected by these basic checks."
+      ],
+      "recommendation": "No common warning signs were detected, but this is not a guarantee of safety. Check the sender and destination before proceeding.",
+      "createdAt": "2026-12-29T13:47:01.961Z"
+    },
+    {
+      "id": "38c3a917-942a-44b4-9fac-ac9902112e13",
+      "kind": "email",
+      "input": "URGENT verify your account",
+      "sender": "security@account-check.example",
+      "score": 75,
+      "verdict": "suspicious",
+      "indicators": [
+        "The message uses urgency or threatens account consequences.",
+        "The message mentions sensitive credentials or financial information.",
+        "The message requests payment or an unusual transfer.",
+        "The message encourages you to click, sign in, or provide details."
+      ],
+      "recommendation": "Do not click links, open unexpected attachments, or share information. Verify the request using a separate, known contact method.",
+      "createdAt": "2026-12-29T13:44:48.943Z"
+    },
+    {
+      "id": "4755ebcf-a8b2-45aa-8935-b9ab0298c0cf",
+      "kind": "url",
+      "input": "https://[2001:db8::1]",
+      "score": 38,
+      "verdict": "suspicious",
+      "indicators": [
+        "The link uses an IP address instead of a domain name.",
+        "The path or query uses words commonly used to create urgency or request account action."
+      ],
+      "recommendation": "Avoid opening this link. If it claims to be from a service you use, visit that service through its official app or a saved address.",
+      "createdAt": "2026-12-29T13:44:48.930Z"
+    },
+    {
+      "id": "d7a2af09-d72f-42d7-b494-0d14b06b9705",
+      "kind": "url",
+      "input": "https://example.com",
+      "score": 0,
+      "verdict": "lower-risk",
+      "indicators": [
+        "No common warning signs were detected by these basic checks."
+      ],
+      "recommendation": "No common warning signs were detected, but this is not a guarantee of safety. Check the sender and destination before proceeding.",
+      "createdAt": "2026-12-29T13:44:48.908Z"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "d3bb2c01-f65d-4351-a4a8-41893dae3b33",
+      "score": 100,
+      "correct": 5,
+      "total": 5,
+      "answers": [
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Urgency is a common pressure tactic. Check your account through a trusted route instead of the message link."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Read the actual registered domain from right to left. Extra words or a brand name in a subdomain do not prove the site belongs to that brand."
+        },
+        {
+          "selected": 0,
+          "correct": 0,
+          "isCorrect": true,
+          "explanation": "A separate known channel helps confirm identity without relying on a possibly compromised email or account."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "HTTPS protects the connection, not the site's intentions. Check the domain and context as well."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Unexpected files and requests to enable active content are warning signs. Verify them before opening."
+        }
+      ],
+      "createdAt": "2026-12-29T13:47:01.979Z"
+    },
+    {
+      "id": "034d58f9-44a5-4955-b71f-0eaf81711400",
+      "score": 100,
+      "correct": 5,
+      "total": 5,
+      "answers": [
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Urgency is a common pressure tactic. Check your account through a trusted route instead of the message link."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Read the actual registered domain from right to left. Extra words or a brand name in a subdomain do not prove the site belongs to that brand."
+        },
+        {
+          "selected": 0,
+          "correct": 0,
+          "isCorrect": true,
+          "explanation": "A separate known channel helps confirm identity without relying on a possibly compromised email or account."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "HTTPS protects the connection, not the site's intentions. Check the domain and context as well."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Unexpected files and requests to enable active content are warning signs. Verify them before opening."
+        }
+      ],
+      "createdAt": "2026-12-29T13:46:47.944Z"
+    },
+    {
+      "id": "610deb65-1dba-41a1-bf8d-9295c6c5d181",
+      "score": 100,
+      "correct": 5,
+      "total": 5,
+      "answers": [
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Urgency is a common pressure tactic. Check your account through a trusted route instead of the message link."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Read the actual registered domain from right to left. Extra words or a brand name in a subdomain do not prove the site belongs to that brand."
+        },
+        {
+          "selected": 0,
+          "correct": 0,
+          "isCorrect": true,
+          "explanation": "A separate known channel helps confirm identity without relying on a possibly compromised email or account."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "HTTPS protects the connection, not the site's intentions. Check the domain and context as well."
+        },
+        {
+          "selected": 1,
+          "correct": 1,
+          "isCorrect": true,
+          "explanation": "Unexpected files and requests to enable active content are warning signs. Verify them before opening."
+        }
+      ],
+      "createdAt": "2026-12-29T13:45:02.520Z"
+    }
+  ]
+}

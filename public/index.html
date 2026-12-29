@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f5">
+  <meta name="description" content="Build confidence spotting suspicious links, phishing emails, and social-engineering tactics.">
+  <title>Signal — Phishing Awareness</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="overview" aria-label="Signal home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7-4.8 11.8-11 14C9.8 26.8 5 22 5 15V7l11-4Z"/><path d="m11.5 15.5 3 3 6-6"/></svg></span>
+        <span class="brand-name">signal<span>.</span></span>
+      </a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="url-checker"><span class="nav-icon">↗</span>Link checker</button>
+        <button class="nav-item" data-page="email-checker"><span class="nav-icon">✉</span>Email analyzer</button>
+        <button class="nav-item" data-page="quiz"><span class="nav-icon">✳</span>Knowledge check</button>
+        <button class="nav-item" data-page="lessons"><span class="nav-icon">▤</span>Guided lessons</button>
+        <button class="nav-item" data-page="history"><span class="nav-icon">◷</span>Activity history</button>
+        <button class="nav-item" data-page="library"><span class="nav-icon">▤</span>Example library</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <span class="tip-spark">✳</span>
+          <p class="tip-label">A good habit</p>
+          <p>When in doubt, go directly to the official website instead of following a message link.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">S</div>
+          <div><div class="profile-name">Security learner</div><div class="profile-role">Personal workspace</div></div>
+          <span class="profile-more">···</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-current">Overview</strong></div>
+        <div class="topbar-right"><span class="privacy-label"><span class="privacy-dot"></span>Private workspace</span><div class="topbar-avatar">S</div></div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-view active" id="page-overview">
+          <div class="welcome-row">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> YOUR SECURITY, AT A GLANCE</p><h1>Stay a step <span>ahead.</span></h1><p class="page-subtitle">Build the confidence to spot the signs before you click.</p></div>
+            <div class="today-pill"><span class="calendar-icon">▦</span><span id="today-label"></span></div>
+          </div>
+
+          <section class="hero-card">
+            <div class="hero-copy">
+              <div class="hero-tag"><span class="hero-tag-dot"></span> YOUR DAILY SECURITY BRIEF</div>
+              <h2>Think twice.<br>Click <em>wise.</em></h2>
+              <p>Phishing gets more convincing every day. A few mindful habits can make all the difference.</p>
+              <button class="button button-light" data-page="quiz">Sharpen your instincts <span>↗</span></button>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="orbit-center"><svg viewBox="0 0 120 120"><path d="M60 11 99 25v29c0 24-17 42-39 53C38 96 21 78 21 54V25l39-14Z"/><path d="m43 59 12 12 23-25"/></svg></div>
+              <div class="art-note note-top"><span>✳</span> Pause before you act</div>
+              <div class="art-note note-bottom"><span class="note-check">✓</span> Verify the source</div>
+              <span class="art-spark spark-a">✳</span><span class="art-spark spark-b">·</span>
+            </div>
+            <div class="hero-index">01 <span>/ 03</span></div>
+          </section>
+
+          <section class="stats-grid" aria-label="Your activity">
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">LINKS CHECKED</span><span class="stat-icon stat-blue">↗</span></div><div class="stat-value" id="stat-links">0</div><div class="stat-foot">Links analyzed on this device</div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">EMAILS REVIEWED</span><span class="stat-icon stat-peach">✉</span></div><div class="stat-value" id="stat-emails">0</div><div class="stat-foot">Messages checked for warning signs</div></article>
+            <article class="stat-card"><div class="stat-top"><span class="stat-label">QUIZZES COMPLETED</span><span class="stat-icon stat-mint">✳</span></div><div class="stat-value" id="stat-quizzes">0</div><div class="stat-foot">Knowledge checks taken</div></article>
+            <article class="stat-card score-stat"><div class="stat-top"><span class="stat-label">BEST QUIZ SCORE</span><span class="stat-icon stat-lilac">↗</span></div><div class="stat-value"><span id="stat-score">0</span><small>/ 100</small></div><div class="stat-foot">Knowledge grows with practice</div></article>
+          </section>
+
+          <div class="section-heading"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Your safety toolkit</h2></div><span class="section-caption">Choose a tool to get started</span></div>
+          <section class="tool-grid">
+            <button class="tool-card" data-page="url-checker"><span class="tool-icon tool-icon-blue">↗</span><span class="tool-title">Check a suspicious link</span><span class="tool-desc">Inspect a URL for common warning signs—without opening it.</span><span class="tool-link">Analyze a link <b>→</b></span><span class="tool-card-decoration">01</span></button>
+            <button class="tool-card" data-page="email-checker"><span class="tool-icon tool-icon-peach">✉</span><span class="tool-title">Review an email</span><span class="tool-desc">Learn what urgency, unusual requests, and sender details can reveal.</span><span class="tool-link">Analyze an email <b>→</b></span><span class="tool-card-decoration">02</span></button>
+            <button class="tool-card" data-page="quiz"><span class="tool-icon tool-icon-mint">✳</span><span class="tool-title">Test your instincts</span><span class="tool-desc">Try a quick, practical quiz and see what you’ve learned.</span><span class="tool-link">Take the quiz <b>→</b></span><span class="tool-card-decoration">03</span></button>
+            <button class="tool-card" data-page="lessons"><span class="tool-icon tool-icon-lilac">▤</span><span class="tool-title">Learn step by step</span><span class="tool-desc">Practice three focused lessons on senders, pressure tactics, and links.</span><span class="tool-link">Explore lessons <b>→</b></span><span class="tool-card-decoration">04</span></button>
+          </section>
+          <section class="bottom-grid">
+            <div class="panel activity-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR RECENT ACTIVITY</p><h3>Latest checks</h3></div><span class="live-label"><i></i> LIVE</span></div><div id="activity-list" class="activity-list"><div class="empty-state"><span>⌁</span><p>Your checks will show up here.</p><small>Start with a suspicious link or email.</small></div></div></div>
+            <div class="panel reminder-panel"><div class="reminder-symbol">✳</div><p class="eyebrow">THE 3-SECOND PAUSE</p><h3>Before you click,<br>ask yourself:</h3><ul><li><span>01</span> Was I expecting this?</li><li><span>02</span> Does the sender look right?</li><li><span>03</span> Can I verify it another way?</li></ul></div>
+          </section>
+          <p class="disclaimer">Signal uses basic pattern checks for learning purposes. Results are not a security guarantee. URL history stores the site origin only; email bodies are checked but not retained.</p>
+        </section>
+
+        <section class="page-view" id="page-url-checker">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> LINK CHECKER</p><h1>Pause before <span>you click.</span></h1><p class="page-subtitle">Check a link for common warning signs. We inspect the text only—we never open or visit it.</p></div>
+          <div class="analyzer-layout">
+            <div class="panel analyzer-panel"><div class="panel-kicker"><span class="tool-icon tool-icon-blue">↗</span><div><h2>Analyze a URL</h2><p>Paste the complete link, including https://</p></div></div><form id="url-form"><label for="url-input">SUSPICIOUS LINK</label><div class="input-wrap url-input-wrap"><span>↗</span><input id="url-input" name="url" type="text" maxlength="2048" placeholder="https://example.com/verify" autocomplete="url" required></div><p class="field-hint">The checker does not follow links or make requests to the website.</p><button class="button button-primary" type="submit">Check this link <span>→</span></button></form><div id="url-result" class="result-slot" aria-live="polite"></div></div>
+            <aside class="panel how-panel"><p class="eyebrow">WHAT WE LOOK FOR</p><h3>Small clues.<br>Big difference.</h3><p class="how-copy">A suspicious link can look familiar at first glance. Take a closer look at the details.</p><div class="checklist"><div><span>01</span><p>Unfamiliar or unusually long domains</p></div><div><span>02</span><p>Pressure words in the URL</p></div><div><span>03</span><p>Non-standard ports or IP addresses</p></div><div><span>04</span><p>Links that skip secure HTTPS</p></div></div><div class="privacy-note"><span>◈</span><p><strong>Private by design</strong><br>Only basic patterns are checked. Nothing visits the link.</p></div></aside>
+          </div>
+          <div class="sample-strip"><div><span class="sample-spark">✳</span><div><strong>Want to learn by example?</strong><p>Explore common phishing patterns in our example library.</p></div></div><button class="text-button" data-page="library">Browse examples <span>→</span></button></div>
+        </section>
+
+        <section class="page-view" id="page-email-checker">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> EMAIL ANALYZER</p><h1>Read between <span>the lines.</span></h1><p class="page-subtitle">Look for common social-engineering clues in a message—no email is sent or opened.</p></div>
+          <div class="analyzer-layout">
+            <div class="panel analyzer-panel"><div class="panel-kicker"><span class="tool-icon tool-icon-peach">✉</span><div><h2>Review an email</h2><p>Enter message details to learn what to look out for.</p></div></div><form id="email-form"><label for="sender-input">SENDER ADDRESS</label><div class="input-wrap"><input id="sender-input" name="sender" type="text" maxlength="254" placeholder="name@example.com" autocomplete="off" required></div><label for="subject-input">SUBJECT LINE</label><div class="input-wrap"><input id="subject-input" name="subject" type="text" maxlength="200" placeholder="What does the message say?" required></div><label for="body-input">MESSAGE BODY</label><div class="input-wrap textarea-wrap"><textarea id="body-input" name="body" maxlength="8000" rows="5" placeholder="Paste the message text here (leave out sensitive information)." required></textarea></div><p class="field-hint">Avoid including real passwords, personal details, or confidential content.</p><button class="button button-primary" type="submit">Review this email <span>→</span></button></form><div id="email-result" class="result-slot" aria-live="polite"></div></div>
+            <aside class="panel how-panel"><p class="eyebrow">COMMON RED FLAGS</p><h3>Trust your pause.</h3><p class="how-copy">Phishing messages often try to make careful people act quickly. Look for a combination of signals.</p><div class="checklist"><div><span>01</span><p>Unexpected urgency or threats</p></div><div><span>02</span><p>Requests for passwords or codes</p></div><div><span>03</span><p>Unusual payments or gift cards</p></div><div><span>04</span><p>Generic greetings and odd links</p></div></div><div class="privacy-note"><span>◈</span><p><strong>Keep it private</strong><br>Checks are stored on this device. Do not paste real sensitive information.</p></div></aside>
+          </div>
+        </section>
+
+        <section class="page-view" id="page-quiz">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> KNOWLEDGE CHECK</p><h1>Trust your <span>instincts.</span></h1><p class="page-subtitle">Five everyday scenarios. No trick questions—just useful habits to take with you.</p></div>
+          <div class="quiz-layout"><form id="quiz-form" class="quiz-form"><div class="quiz-progress"><div><span id="quiz-progress-label">YOUR QUICK CHECK</span><strong id="quiz-count">5 questions</strong></div><div class="progress-track"><span id="quiz-progress-bar"></span></div></div><div id="quiz-questions" class="quiz-questions"><div class="loading-state">Loading your questions…</div></div><button class="button button-primary quiz-submit" type="submit">See my results <span>→</span></button></form><aside class="panel quiz-aside"><div class="quiz-aside-icon">✳</div><p class="eyebrow">A LITTLE REMINDER</p><h3>There’s no shame in double-checking.</h3><p>Scammers rely on pressure and distraction. Pausing to verify is a sign of good judgment—not a lack of it.</p><div class="quiz-score-preview"><span>YOUR BEST SCORE</span><strong id="quiz-best-score">—<small>/ 100</small></strong></div></aside></div>
+          <div id="quiz-result" class="quiz-result-slot" aria-live="polite"></div>
+        </section>
+
+        <section class="page-view" id="page-lessons">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> GUIDED LEARNING</p><h1>Small lessons. <span>Stronger instincts.</span></h1><p class="page-subtitle">Learn a few practical habits, then try them in a short knowledge check. Your progress stays on this device.</p></div>
+          <div id="lesson-catalog" class="lesson-catalog"><div class="loading-state">Loading lessons…</div></div>
+          <section id="lesson-player" class="lesson-player" hidden aria-live="polite"></section>
+        </section>
+
+        <section class="page-view" id="page-library">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> EXAMPLE LIBRARY</p><h1>Spot the <span>story.</span></h1><p class="page-subtitle">Explore fictional messages and practice identifying the clues that deserve a closer look.</p></div>
+          <div class="library-note"><span>✳</span><p>Every example below is fictional and uses reserved .example domains. Real phishing messages may look less obvious.</p></div>
+          <div id="example-grid" class="example-grid"><div class="loading-state">Loading examples…</div></div>
+        </section>
+
+        <section class="page-view" id="page-history">
+          <div class="page-header"><p class="eyebrow"><span class="eyebrow-line"></span> ACTIVITY HISTORY</p><h1>Your learning, <span>in focus.</span></h1><p class="page-subtitle">Search past URL checks, email reviews, and quiz scores. Export the filtered results when you need a copy.</p></div>
+          <section class="panel history-panel">
+            <form id="history-filters" class="history-filters">
+              <label class="history-search-label" for="history-search">SEARCH ACTIVITY
+                <input id="history-search" type="search" maxlength="100" placeholder="Search a domain, subject, sender, or clue">
+              </label>
+              <label class="history-type-label" for="history-type">ACTIVITY TYPE
+                <select id="history-type">
+                  <option value="all">All activity</option>
+                  <option value="url">Link checks</option>
+                  <option value="email">Email reviews</option>
+                  <option value="quiz">Quizzes</option>
+                  <option value="lesson">Lessons</option>
+                </select>
+              </label>
+              <button class="button button-primary history-export" id="history-export" type="button" disabled>Export CSV <span>↓</span></button>
+            </form>
+            <div class="history-summary"><span id="history-status" aria-live="polite">Loading activity…</span><span class="history-privacy">Export includes stored history only; email bodies are never retained.</span></div>
+            <div id="history-list" class="history-list" aria-live="polite"></div>
+          </section>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
